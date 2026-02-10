@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<server description="Order Placement Server">
+    
+    <!-- Feature Manager - Using Servlet 3.1 for compatibility -->
+    <featureManager>
+        <feature>servlet-3.1</feature>
+        <feature>jdbc-4.2</feature>
+        <feature>jndi-1.0</feature>
+    </featureManager>
+
+    <!-- HTTP Endpoint Configuration -->
+    <httpEndpoint id="defaultHttpEndpoint"
+                  host="*"
+                  httpPort="9080"
+                  httpsPort="9443" />
+
+    <!-- Application Configuration -->
+    <webApplication id="order-placement-backend"
+                    location="order-placement-backend.war"
+                    contextRoot="/order-placement-backend">
+    </webApplication>
+
+    <!-- Logging Configuration -->
+    <logging traceSpecification="*=info:com.orderplacement.*=all" 
+             maxFileSize="20" 
+             maxFiles="10" />
+
+    <!-- Application Monitor -->
+    <applicationMonitor updateTrigger="polled" pollingRate="500ms"/>
+
+</server>
+
+<!-- Made with Bob -->

@@ -1,0 +1,63 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+backend-tier/target/
+backend-tier/.mvn/
+backend-tier/mvnw
+backend-tier/mvnw.cmd
+
+# Node
+frontend-tier/node_modules/
+frontend-tier/build/
+frontend-tier/.pnp
+frontend-tier/.pnp.js
+
+# Testing
+frontend-tier/coverage/
+
+# Production
+frontend-tier/build
+
+# Misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+
+# Liberty
+backend-tier/liberty/
+backend-tier/wlp/
+
+# Tomcat
+backend-tier/tomcat/
